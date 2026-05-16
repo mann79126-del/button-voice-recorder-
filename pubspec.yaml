@@ -1,0 +1,35 @@
+name: flutter_voice_recorder
+description: A low-size Flutter voice recording application.
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # Provides recording functionality (lightweight)
+  record: ^5.0.5
+  # Allows playing back the recorded audio
+  audioplayers: ^5.2.1
+  # To find the directory to save the recording
+  path_provider: ^2.1.2
+  # For file path joins
+  path: ^1.8.3
+  # For BVR implementation
+  shared_preferences: ^2.2.3
+  geolocator: ^11.0.0
+  uuid: ^4.4.0
+  intl: ^0.19.0
+  flutter_local_notifications: ^21.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
